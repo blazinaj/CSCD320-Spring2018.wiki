@@ -76,6 +76,13 @@ for j = 2 to n                                         c1    n
 - To find total time complexity
   - Multiply the constant time * the cost
   - Add those together
+- Summation formula for sum of numbers from 1 to n
+  - (2+n)(n-1)/2 - 2(n-1)
+- Simplifies to 2n^2 + 4n - 5
+- This is BIG-THETA(n^2)
+  - This is the *Worst-Case* time complexity of the insertion sort algorithm
+  - "It is on the order of n^2"
+- Since Insertion Sort has two nested loops, with n steps, the worst case time complexity is n * n = n^2
 ## Measure speed of an algorithm
 - How many constant time operations are executed?
 - WHat is the worst case count?
