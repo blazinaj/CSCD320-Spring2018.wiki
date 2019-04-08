@@ -29,6 +29,7 @@ T(n) = Theta(n^logb(a) x log(n))
 AND (2) af(n/b) <= cf(n) for some constant c < 1 and all sufficiently large n, then T(n) = Theta(f(n))
 
 **Example of case 1:**
+- Case 1 is upper bound, so it's Big O
 - T(n) = 16T(n/4) + n
   - a = 16
   - b = 4
@@ -37,7 +38,8 @@ AND (2) af(n/b) <= cf(n) for some constant c < 1 and all sufficiently large n, t
   - f(n) = O(n) = O(n^(2-1)) for e = 1
     - T(n) = theta(n^2)
 
-**Example of case 2: **
+**Example of case 2:**
+- Case 2 is equal, so it's Theta
 - T(n) = T(3n/4) + 2
   - a = 1
   - b = 4/3
@@ -45,3 +47,12 @@ AND (2) af(n/b) <= cf(n) for some constant c < 1 and all sufficiently large n, t
   - f(n) = 2
   - f(n) = 2 = theta(1) = theta(n^0)
     - T(n) = theta(log(n)) 
+
+**Example of case 3:**
+- T(n) = 3T(n/4) + nlog(n)
+  - a = 3
+  - b = 4
+  - logb(a) = logb(3) (it is < 1)
+  - f(n) = nlog(n)
+  - f(n) = 
+    - T(n) n= Theta(nlog(n))
