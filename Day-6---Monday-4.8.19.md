@@ -6,3 +6,6 @@
 - Theta(n) = time cost for merging the results
 
 ## Inductive Proof
+1. Base Case: when n = 1, the claim is true
+2. Hypothesis: Assume n = k for some k >= 1
+3. Inductive Step: When n = k + 1
