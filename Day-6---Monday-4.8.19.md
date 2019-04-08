@@ -9,3 +9,39 @@
 1. Base Case: when n = 1, the claim is true
 2. Hypothesis: Assume n = k for some k >= 1
 3. Inductive Step: When n = k + 1
+
+## Substitution Method
+### Methodology
+- The recurrence itself is an inductive definition of T(n)
+- First make a guess of a non-inductive formula of T(n)
+- Then prove whether the guess is correct or not
+
+### Bad News
+- How well we can guess is a critical step
+
+## Master Method
+### Form: T(n) = aT(n/b) + f(n) where a >= 1 and b > 1 are constants
+1. If f(n) = O(n^logb(a-e)) for some constant e > 0, then
+T(n) = Theta(n^logb(a))
+2. If f(n) = Theta(n^logb(a)), then
+T(n) = Theta(n^logb(a) x log(n))
+3. If (1) f(n) = Omega(n^logb(a+e)) for some constant e>0,
+AND (2) af(n/b) <= cf(n) for some constant c < 1 and all sufficiently large n, then T(n) = Theta(f(n))
+
+Example of case 1:
+- T(n) = 16T(n/4) + n
+  - a = 16
+  - b = 4
+  - logb(a) = log4(16) = 2
+  - f(n) = n
+  - f(n) = O(n) = O(n^(2-1)) for e = 1
+    - T(n) = theta(n^2)
+
+Example of case 2: 
+- T(n) = T(3n/4) + 2
+  - a = 1
+  - b = 4/3
+  - logb(a) = log3/4(1) = 0
+  - f(n) = 2
+  - f(n) = 2 = theta(1) = theta(n^0)
+    - T(n) = theta(log(n)) 
