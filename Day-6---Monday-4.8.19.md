@@ -21,6 +21,7 @@
 
 ## Master Method
 ### Form: T(n) = aT(n/b) + f(n) where a >= 1 and b > 1 are constants
+- MUST BE POLYNOMIALLY LARGER SOMETHING OR OTHER
 1. If f(n) = O(n^logb(a-e)) for some constant e > 0, then
 T(n) = Theta(n^logb(a))
 2. If f(n) = Theta(n^logb(a)), then
@@ -56,3 +57,9 @@ AND (2) af(n/b) <= cf(n) for some constant c < 1 and all sufficiently large n, t
   - f(n) = nlog(n)
   - f(n) = 
     - T(n) n= Theta(nlog(n))
+
+## Simplified
+T(n) = aT(n/b) + n^k where a >= 1 and b > 1 are constants
+1. if a > b^k then: T(n) = Theta(n^logb(a))
+2. if a = b^k then: T(n) = Theta(n^klog(n))
+3. if a < b^k then: T(n) = Theta(n^k)
