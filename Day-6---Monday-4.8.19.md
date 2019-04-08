@@ -28,7 +28,7 @@ T(n) = Theta(n^logb(a) x log(n))
 3. If (1) f(n) = Omega(n^logb(a+e)) for some constant e>0,
 AND (2) af(n/b) <= cf(n) for some constant c < 1 and all sufficiently large n, then T(n) = Theta(f(n))
 
-Example of case 1:
+**Example of case 1:**
 - T(n) = 16T(n/4) + n
   - a = 16
   - b = 4
@@ -37,7 +37,7 @@ Example of case 1:
   - f(n) = O(n) = O(n^(2-1)) for e = 1
     - T(n) = theta(n^2)
 
-Example of case 2: 
+**Example of case 2: **
 - T(n) = T(3n/4) + 2
   - a = 1
   - b = 4/3
