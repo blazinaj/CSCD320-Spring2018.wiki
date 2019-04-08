@@ -14,6 +14,7 @@
 ## AutoGradr.com
 - Code: XGOSP7
 - Programming assignments
+- In java it must be named `Main.java`
 ## Review
 - Linked List
 - Stacks
