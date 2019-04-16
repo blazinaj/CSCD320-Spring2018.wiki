@@ -30,3 +30,28 @@
 
 - Height of a node: the number of edges on the longest path to a leave
 - black height of a node x: BH(X) is the number of black nodes (including nil) of the path from x to a leaf not counting x itself
+![RB Tree Height Example](https://github.com/blazinaj/CSCD320-Spring2018/blob/master/black%20height.PNG)
+
+claim: any node with height of h has BH >= h/2
+
+## operations
+### non-modifying O(logn)
+- minimum
+- maximum
+- successor
+- predecessor
+- search
+### modifying O(??)
+- insert
+- delete
+
+## Insertion
+- if we insert, 
+
+## Deletion
+- can delete a RED node no problem
+- have to be careful deleting a BLACK node
+
+## Tree restructering
+### Rotation:
+- 
